@@ -1,0 +1,25 @@
+{
+  "name": "llmapi",
+  "version": "1.0.0",
+  "description": "使用OpenAI API的Node.js项目，支持HTTPS代理和流式聊天",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["openai", "llm", "typescript", "node", "stream", "proxy"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1",
+    "https-proxy-agent": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1"
+  }
+}
